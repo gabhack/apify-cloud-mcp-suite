@@ -1,5 +1,7 @@
 # Cloud, FinOps & Publishing MCP Server Suite (Apify Store Pay-Per-Event Ready)
 
+[![Glama MCP](https://img.shields.io/badge/MCP%20Registry-Glama%20%26%20Official%20server.json-2563eb?style=for-the-badge)](https://glama.ai/mcp/servers)
+> **Security & Context Footprint:** 100% read-only local/stateless computation (zero AWS/cloud credentials leave your machine; compact JSON responses designed for minimal LLM context window usage).
 [![CI](https://github.com/gabhack/apify-cloud-mcp-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/gabhack/apify-cloud-mcp-suite/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
