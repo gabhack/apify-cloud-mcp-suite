@@ -6,6 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabhack.github.io/cloudcert-lab/)
+[![AWS Cloud DevTools](https://img.shields.io/badge/31%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
 [![Pro Vault](https://img.shields.io/badge/Pro%20Vault-2%2C860%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
 [![MCP Handbook](https://img.shields.io/badge/Kindle%20Book-Production%20MCP%20%26%20AI%20Agents-ff9900?style=for-the-badge)](https://www.amazon.com/dp/B0HTKF39YF)
 
