@@ -3,9 +3,9 @@
 > Three lightweight, production-ready Model Context Protocol (MCP) servers packaged for Apify Store Pay-Per-Event (PPE) and local stdio/HTTP execution: Cloud Certification Blueprint Intelligence (11 AWS/Azure/GCP exams), Multi-Cloud FinOps Cost Estimator, and Indie Publishing KDP/Udemy SEO Auditor.
 
 - Repository: https://github.com/gabhack/apify-cloud-mcp-suite
-- 31 Free Browser-Only AWS & LLM FinOps Calculators: https://gabhack.github.io/aws-cloud-tools/
+- 39 Free Browser-Only AWS & LLM FinOps Calculators: https://gabhack.github.io/aws-cloud-tools/
 - AWS AI SaaS Terraform Starter (FastAPI + Bedrock + ECS Fargate Graviton, MIT): https://github.com/gabhack/aws-ai-saas-terraform-starter
-- CloudCert Lab Simulator (11 Certs · 2,860 Qs): https://gabhack.github.io/cloudcert-lab/
+- CloudCert Lab Simulator (14 Certs · 3,700 Qs): https://gabhack.github.io/cloudcert-lab/
 - TuringTec Agent Studio (B2B AI Agents & ROI Calculators): https://gabhack.github.io/turingtec-agent-studio/
 - Live B2B AI Platform: https://turingagentes.com/
 - Gumroad Pro Vault ($19.99–$99): https://gabbler407.gumroad.com/
