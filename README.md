@@ -6,8 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabhack.github.io/cloudcert-lab/)
-[![AWS Cloud DevTools](https://img.shields.io/badge/39%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
-[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-3%2C700%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
+[![AWS Cloud DevTools](https://img.shields.io/badge/71%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
+[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
 [![MCP Handbook](https://img.shields.io/badge/Kindle%20Book-Production%20MCP%20%26%20AI%20Agents-ff9900?style=for-the-badge)](https://www.amazon.com/dp/B0HTKF39YF)
 
 > **Semantic Discovery Summary (for `mcp.apify.com` `search-actors` & autonomous AI agents):**
@@ -101,9 +101,9 @@ curl -s http://127.0.0.1:8080/mcp \
 
 ## Related Multi-Cloud & AI Exam Resources (2026–2027)
 
-- **Free Multi-Cloud Exam Simulator (9 Certifications · 135 Free Qs + Flashcards):** https://gabhack.github.io/cloudcert-lab/
+- **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + Flashcards):** https://gabhack.github.io/cloudcert-lab/
 - **Full Machine-Readable Reference (`llms-full.txt`):** https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- **Pro All-Access Vault (2,860 Scenarios · 44 Timed Mocks · 275-Hack Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro
+- **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro
 - **Amazon Kindle & Print Practice Exams Series (Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
 - **Official Udemy Practice Test Courses (`9/9` LIVE):**
   - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26)
