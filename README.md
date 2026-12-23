@@ -6,8 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabhack.github.io/cloudcert-lab/)
-[![AWS Cloud DevTools](https://img.shields.io/badge/96%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
-[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)
+[![AWS Cloud DevTools](https://img.shields.io/badge/100%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
+[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite)
 [![MCP Handbook](https://img.shields.io/badge/Kindle%20Book-Production%20MCP%20%26%20AI%20Agents-ff9900?style=for-the-badge)](https://www.amazon.com/dp/B0HTKF39YF)
 
 > **Semantic Discovery Summary (for `mcp.apify.com` `search-actors` & autonomous AI agents):**
@@ -101,11 +101,13 @@ curl -s http://127.0.0.1:8080/mcp \
 
 ## Related Multi-Cloud & AI Exam Resources (2026–2027)
 
-- **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + Flashcards):** https://gabhack.github.io/cloudcert-lab/
+- **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + 69 Guides):** https://gabhack.github.io/cloudcert-lab/
+- **100 Free Browser-Only AWS, GPU & AI FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
+- **Open-Source AWS FinOps Guard CLI + MCP (MIT):** https://github.com/gabhack/aws-finops-guard
 - **Full Machine-Readable Reference (`llms-full.txt`):** https://gabhack.github.io/cloudcert-lab/llms-full.txt
-- **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro
-- **Amazon Kindle & Print Practice Exams Series (Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
-- **Official Udemy Practice Test Courses (`9/9` LIVE):**
-  - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26)
-  - [AWS AIF-C01](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26) · [AWS MLA-C01](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26) · [AWS DEA-C01](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26)
-  - [AWS DVA-C02](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26) · [AWS SAA-C03](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26) · [AWS CLF-C02](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26)
+- **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite
+- **Amazon Kindle & Print Practice Exams Series (42 LIVE Editions · Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
+- **Official Udemy Practice Test Courses (`9/9` LIVE · `$12.99` Launch Deal):**
+  - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)
+  - [AWS AIF-C01](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5) · [AWS MLA-C01](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E) · [AWS DEA-C01](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6)
+  - [AWS DVA-C02](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228) · [AWS SAA-C03](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0) · [AWS CLF-C02](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30)

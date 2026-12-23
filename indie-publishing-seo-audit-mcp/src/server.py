@@ -175,12 +175,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
         if len(title) < 18 or len(title) > 90:
             issues.append(f"Title length ({len(title)} chars) should be 18–90 chars with an outcome-focused hook.")
         if not re.search(r"\d", title):
-            tips.append("Include a concrete deliverable count or metric in the title (e.g., '2,860 Scenarios', '50+ Templates').")
+            tips.append("Include a concrete deliverable count or metric in the title (e.g., '4,220 Scenarios', '100+ Calculators').")
         bullets = len(re.findall(r"(?m)^\s*[-*✓•]", desc))
         if bullets < 3:
             issues.append(f"Only {bullets} bullet points detected in description; add >=3 outcome-oriented 'What's Inside' bullets.")
         if price > 0 and anchor <= price:
-            issues.append("Missing value-stack anchor_price_usd > price_usd (e.g., $449 value -> $19.99) to lift perceived savings.")
+            issues.append("Missing value-stack anchor_price_usd > price_usd (e.g., $799 value -> $19.99) to lift perceived savings.")
         if not has_free_sample:
             tips.append("Offer a free sample / PWYW tier or live diagnostic to capture cold traffic emails for follow-up upsells.")
         if not re.search(r"(instant|lifetime|refund|guarantee|no subscription|one-time)", desc.lower()):
