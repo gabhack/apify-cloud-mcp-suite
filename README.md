@@ -5,8 +5,8 @@
 [![CI](https://github.com/gabhack/apify-cloud-mcp-suite/actions/workflows/ci.yml/badge.svg)](https://github.com/gabhack/apify-cloud-mcp-suite/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-15803d?style=for-the-badge)](./LICENSE)
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
-[![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabhack.github.io/cloudcert-lab/)
-[![AWS Cloud DevTools](https://img.shields.io/badge/100%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabhack.github.io/aws-cloud-tools/)
+[![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabrielnino.com/cloudcert-lab/)
+[![AWS Cloud DevTools](https://img.shields.io/badge/100%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabrielnino.com/aws-cloud-tools/)
 [![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite)
 [![MCP Handbook](https://img.shields.io/badge/Kindle%20Book-Production%20MCP%20%26%20AI%20Agents-ff9900?style=for-the-badge)](https://www.amazon.com/dp/B0HTKF39YF)
 
@@ -101,10 +101,11 @@ curl -s http://127.0.0.1:8080/mcp \
 
 ## Related Multi-Cloud & AI Exam Resources (2026–2027)
 
-- **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + 69 Guides):** https://gabhack.github.io/cloudcert-lab/
-- **100 Free Browser-Only AWS, GPU & AI FinOps Calculators:** https://gabhack.github.io/aws-cloud-tools/
+- **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + 69 Guides):** https://gabrielnino.com/cloudcert-lab/
+- **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit (Zero Signup):** https://gabrielnino.com/free-kit/
+- **100 Free Browser-Only AWS, GPU & AI FinOps Calculators:** https://gabrielnino.com/aws-cloud-tools/
 - **Open-Source AWS FinOps Guard CLI + MCP (MIT):** https://github.com/gabhack/aws-finops-guard
-- **Full Machine-Readable Reference (`llms-full.txt`):** https://gabhack.github.io/cloudcert-lab/llms-full.txt
+- **Full Machine-Readable Reference (`llms-full.txt`):** https://gabrielnino.com/cloudcert-lab/llms-full.txt
 - **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite
 - **Amazon Kindle & Print Practice Exams Series (42 LIVE Editions · Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
 - **Official Udemy Practice Test Courses (`9/9` LIVE · `$12.99` Launch Deal):**

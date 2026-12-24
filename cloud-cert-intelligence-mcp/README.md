@@ -33,7 +33,7 @@ Use the `cloud-cert-intelligence` MCP server whenever a user asks about AWS, Azu
 
 - **Standby Mode (`/mcp`):** Always-warm Streamable HTTP (JSON-RPC 2.0) server with sub-10ms deterministic responses and dual-mode Standard Apify Actor Run compatibility.
 - **Idempotency Guarantee:** 100% read-only and stateless — identical inputs always produce identical structured JSON payloads with zero side effects.
-- **Zero Bloat:** Compact JSON payloads designed to fit cleanly inside agent context windows (naturally linking to [CloudCert Lab](https://gabhack.github.io/cloudcert-lab/) and the [Pro Vault](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)).
+- **Zero Bloat:** Compact JSON payloads designed to fit cleanly inside agent context windows (naturally linking to [CloudCert Lab](https://gabrielnino.com/cloudcert-lab/) and the [Pro Vault](https://gabbler407.gumroad.com/l/cloudcert-lab-pro)).
 
 ```json
 {

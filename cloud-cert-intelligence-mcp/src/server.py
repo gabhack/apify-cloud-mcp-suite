@@ -137,8 +137,8 @@ EXTRA_BLUEPRINTS = {
             "4": "Domain 4: Operational Efficiency and Optimization (12%)",
             "5": "Domain 5: Testing, Validation, and Troubleshooting (11%)",
         },
-        "guide_url": "https://gabhack.github.io/cloudcert-lab/exams/aws-aip-c01-guide/",
-        "free_simulator_url": "https://gabhack.github.io/cloudcert-lab/?tool=calculator&cert=aws-aip-c01",
+        "guide_url": "https://gabrielnino.com/cloudcert-lab/exams/aws-aip-c01-guide/",
+        "free_simulator_url": "https://gabrielnino.com/cloudcert-lab/?tool=calculator&cert=aws-aip-c01",
     }
 }
 
@@ -208,7 +208,7 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
                 "duration_min": c["duration_min"],
                 "pass_pct": c["pass_pct"],
                 "domains_count": len(c["domains"]),
-                "guide_url": f"https://gabhack.github.io/cloudcert-lab/exams/{c['slug']}/",
+                "guide_url": f"https://gabrielnino.com/cloudcert-lab/exams/{c['slug']}/",
             }
             for c in certs
         ]
@@ -232,10 +232,10 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
                 "pass_pct": cert["pass_pct"],
                 "exam_fee_usd": EXAM_FEES_USD.get(cert["slug"], 150),
                 "domains": cert["domains"],
-                "guide_url": cert.get("guide_url", f"https://gabhack.github.io/cloudcert-lab/exams/{cert['slug']}/"),
+                "guide_url": cert.get("guide_url", f"https://gabrielnino.com/cloudcert-lab/exams/{cert['slug']}/"),
                 "free_simulator_url": cert.get(
                     "free_simulator_url",
-                    f"https://gabhack.github.io/cloudcert-lab/?exam={cert['slug']}&mode=study",
+                    f"https://gabrielnino.com/cloudcert-lab/?exam={cert['slug']}&mode=study",
                 ),
                 "udemy_course_url": UDEMY_COURSE_URLS.get(cert["slug"], ""),
                 "kdp_book_url": KDP_BOOK_URLS.get(cert["slug"], "https://www.amazon.com/author/gabrieln"),
@@ -304,7 +304,7 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
             "status": status,
             "exam_fee_at_risk_usd": fee_usd,
             "recommended_daily_questions": daily_qs,
-            "calculator_url": f"https://gabhack.github.io/cloudcert-lab/?tool=calculator&cert={cert['slug']}",
+            "calculator_url": f"https://gabrielnino.com/cloudcert-lab/?tool=calculator&cert={cert['slug']}",
             "pro_vault_url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro",
         }
 
