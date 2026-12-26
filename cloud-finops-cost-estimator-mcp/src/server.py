@@ -122,6 +122,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
                 "total_monthly_rest_api": total_rest,
             },
             "finops_tips": tips,
+            "resources": {
+                "free_calculators_url": "https://gabrielnino.com/aws-cloud-tools/",
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "vscode_extension_url": "https://github.com/gabhack/aws-finops-guard/releases/latest",
+                "pro_remediation_url": "https://gabbler407.gumroad.com/",
+            },
         }
 
     if name == "estimate_llm_monthly_cost":
@@ -152,6 +158,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
                 "Enable prompt/context caching for static system prompts >1,024 tokens to cut input costs by 50–90%.",
                 "Route classification and extraction steps to micro/flash tiers; reserve frontier models for final synthesis.",
             ],
+            "resources": {
+                "free_calculators_url": "https://gabrielnino.com/aws-cloud-tools/",
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "vscode_extension_url": "https://github.com/gabhack/aws-finops-guard/releases/latest",
+                "pro_remediation_url": "https://gabbler407.gumroad.com/",
+            },
         }
 
     return {"ok": False, "error": f"Unknown tool: {name}"}
@@ -166,7 +178,7 @@ def handle_mcp_rpc(req: dict[str, Any], request_id: str | None = None) -> dict[s
     if method == "ping":
         return {"jsonrpc": "2.0", "id": req_id, "result": {}}
     if method == "initialize":
-        return {"jsonrpc": "2.0", "id": req_id, "result": {"protocolVersion": "2025-03-26", "capabilities": {"tools": {}}, "serverInfo": {"name": "cloud-finops-cost-estimator-mcp", "version": "1.1.0"}}}
+        return {"jsonrpc": "2.0", "id": req_id, "result": {"protocolVersion": "2025-03-26", "capabilities": {"tools": {}}, "serverInfo": {"name": "cloud-finops-cost-estimator-mcp", "version": "1.2.0"}}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": req_id, "result": {"tools": TOOLS}}
     if method == "tools/call":
@@ -186,7 +198,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self.path.split("?", 1)[0]
         if path in ("/", "/health"):
-            body = json.dumps({"status": "ok", "server": "cloud-finops-cost-estimator-mcp", "version": "1.1.0", "mcp_path": "/mcp"}).encode("utf-8")
+            body = json.dumps({"status": "ok", "server": "cloud-finops-cost-estimator-mcp", "version": "1.2.0", "mcp_path": "/mcp"}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(body)))
@@ -257,5 +269,5 @@ if __name__ == "__main__":
         run_standard_actor()
     else:
         port = int(os.environ.get("ACTOR_WEB_SERVER_PORT", os.environ.get("PORT", "8080")))
-        print(f"Cloud FinOps MCP v1.1.0 listening on :{port}/mcp", flush=True)
+        print(f"Cloud FinOps MCP v1.2.0 listening on :{port}/mcp", flush=True)
         ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()

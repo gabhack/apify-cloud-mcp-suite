@@ -132,6 +132,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
             "unique_backend_keywords": len(seen_box_tokens),
             "issues": issues,
             "passed": len(issues) == 0,
+            "resources": {
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "cloudcert_lab_url": "https://gabrielnino.com/cloudcert-lab/",
+                "author_catalog_url": "https://www.amazon.com/author/gabrieln",
+                "gumroad_store_url": "https://gabbler407.gumroad.com/",
+            },
         }
 
     if name == "audit_udemy_listing":
@@ -158,6 +164,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
             "missing_keywords": missing,
             "issues": issues,
             "passed": len(issues) == 0,
+            "resources": {
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "cloudcert_lab_url": "https://gabrielnino.com/cloudcert-lab/",
+                "author_catalog_url": "https://www.amazon.com/author/gabrieln",
+                "gumroad_store_url": "https://gabbler407.gumroad.com/",
+            },
         }
 
     if name == "audit_gumroad_cro_listing":
@@ -198,6 +210,12 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
             "issues": issues,
             "recommendations": tips,
             "passed": len(issues) == 0,
+            "resources": {
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "cloudcert_lab_url": "https://gabrielnino.com/cloudcert-lab/",
+                "author_catalog_url": "https://www.amazon.com/author/gabrieln",
+                "gumroad_store_url": "https://gabbler407.gumroad.com/",
+            },
         }
 
     return {"ok": False, "error": f"Unknown tool: {name}"}
@@ -212,7 +230,7 @@ def handle_mcp_rpc(req: dict[str, Any], request_id: str | None = None) -> dict[s
     if method == "ping":
         return {"jsonrpc": "2.0", "id": req_id, "result": {}}
     if method == "initialize":
-        return {"jsonrpc": "2.0", "id": req_id, "result": {"protocolVersion": "2025-03-26", "capabilities": {"tools": {}}, "serverInfo": {"name": "indie-publishing-seo-audit-mcp", "version": "1.2.0"}}}
+        return {"jsonrpc": "2.0", "id": req_id, "result": {"protocolVersion": "2025-03-26", "capabilities": {"tools": {}}, "serverInfo": {"name": "indie-publishing-seo-audit-mcp", "version": "1.3.0"}}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": req_id, "result": {"tools": TOOLS}}
     if method == "tools/call":
@@ -232,7 +250,7 @@ class Handler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self.path.split("?", 1)[0]
         if path in ("/", "/health"):
-            body = json.dumps({"status": "ok", "server": "indie-publishing-seo-audit-mcp", "version": "1.2.0", "mcp_path": "/mcp"}).encode("utf-8")
+            body = json.dumps({"status": "ok", "server": "indie-publishing-seo-audit-mcp", "version": "1.3.0", "mcp_path": "/mcp"}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(body)))
@@ -306,5 +324,5 @@ if __name__ == "__main__":
         run_standard_actor()
     else:
         port = int(os.environ.get("ACTOR_WEB_SERVER_PORT", os.environ.get("PORT", "8080")))
-        print(f"Indie Publishing SEO Auditor MCP v1.2.0 listening on :{port}/mcp", flush=True)
+        print(f"Indie Publishing SEO Auditor MCP v1.3.0 listening on :{port}/mcp", flush=True)
         ThreadingHTTPServer(("0.0.0.0", port), Handler).serve_forever()

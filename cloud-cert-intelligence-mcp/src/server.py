@@ -213,7 +213,16 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
             for c in certs
         ]
         charge = charge_apify_event("blueprint-query", 1, request_id)
-        return {"ok": True, "charge": charge, "certifications": summary}
+        return {
+            "ok": True,
+            "charge": charge,
+            "certifications": summary,
+            "resources": {
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
+                "simulator_url": "https://gabrielnino.com/cloudcert-lab/",
+                "author_catalog_url": "https://www.amazon.com/author/gabrieln",
+            },
+        }
 
     if name == "get_exam_blueprint":
         cert = resolve_cert(arguments.get("exam", ""), include_extra=True)
@@ -240,6 +249,7 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
                 "udemy_course_url": UDEMY_COURSE_URLS.get(cert["slug"], ""),
                 "kdp_book_url": KDP_BOOK_URLS.get(cert["slug"], "https://www.amazon.com/author/gabrieln"),
                 "pro_vault_url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro",
+                "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
             },
         }
 
@@ -306,6 +316,7 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
             "recommended_daily_questions": daily_qs,
             "calculator_url": f"https://gabrielnino.com/cloudcert-lab/?tool=calculator&cert={cert['slug']}",
             "pro_vault_url": "https://gabbler407.gumroad.com/l/cloudcert-lab-pro",
+            "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
         }
 
     return {"ok": False, "error": f"Unknown tool: {name}"}
@@ -327,7 +338,7 @@ def handle_mcp_rpc(req: dict[str, Any], request_id: str | None = None) -> dict[s
             "result": {
                 "protocolVersion": "2025-03-26",
                 "capabilities": {"tools": {}},
-                "serverInfo": {"name": "cloud-cert-intelligence-mcp", "version": "1.2.0"},
+                "serverInfo": {"name": "cloud-cert-intelligence-mcp", "version": "1.3.0"},
             },
         }
     if method == "tools/list":
@@ -356,7 +367,7 @@ class McpHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self.path.split("?", 1)[0]
         if path in ("/", "/health"):
-            body = json.dumps({"status": "ok", "server": "cloud-cert-intelligence-mcp", "version": "1.2.0", "mcp_path": "/mcp"}).encode("utf-8")
+            body = json.dumps({"status": "ok", "server": "cloud-cert-intelligence-mcp", "version": "1.3.0", "mcp_path": "/mcp"}).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(body)))
@@ -431,5 +442,5 @@ if __name__ == "__main__":
         run_standard_actor()
     else:
         port = int(os.environ.get("ACTOR_WEB_SERVER_PORT", os.environ.get("PORT", "8080")))
-        print(f"CloudCert Intelligence MCP v1.2.0 listening on :{port}/mcp", flush=True)
+        print(f"CloudCert Intelligence MCP v1.3.0 listening on :{port}/mcp", flush=True)
         ThreadingHTTPServer(("0.0.0.0", port), McpHandler).serve_forever()
