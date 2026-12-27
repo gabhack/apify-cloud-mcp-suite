@@ -126,7 +126,7 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
                 "free_calculators_url": "https://gabrielnino.com/aws-cloud-tools/",
                 "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
                 "vscode_extension_url": "https://github.com/gabhack/aws-finops-guard/releases/latest",
-                "pro_remediation_url": "https://gabbler407.gumroad.com/",
+                "pro_remediation_url": "https://gabbler407.gumroad.com/l/aws-finops-guard-pro",
             },
         }
 
@@ -162,7 +162,7 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
                 "free_calculators_url": "https://gabrielnino.com/aws-cloud-tools/",
                 "free_pdf_kit_url": "https://gabrielnino.com/free-kit/",
                 "vscode_extension_url": "https://github.com/gabhack/aws-finops-guard/releases/latest",
-                "pro_remediation_url": "https://gabbler407.gumroad.com/",
+                "pro_remediation_url": "https://gabbler407.gumroad.com/l/aws-finops-guard-pro",
             },
         }
 
