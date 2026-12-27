@@ -8,7 +8,8 @@
 - CloudCert Lab Simulator (16 Certs · 4,220 Qs): https://gabrielnino.com/cloudcert-lab/
 - TuringTec Agent Studio (B2B AI Agents & ROI Calculators): https://gabhack.github.io/turingtec-agent-studio/
 - Live B2B AI Platform: https://turingagentes.com/
-- Gumroad Pro Vault ($19.99–$99): https://gabbler407.gumroad.com/
+- Gumroad Impulse Pro Kits ($2.99–$7 — CloudCert Lab Pro $3.99, AWS FinOps Guard Pro $7, GattoDev 50 Bugs $2.99, System Design Bundle $4.99): https://gabbler407.gumroad.com/
+- Gabriel Niño Hub & Services: https://gabrielnino.com/ | 48h Async FinOps Audit ($99): https://gabrielnino.com/finops-audit/ | AI Workshops: https://gabrielnino.com/taller-ia/ | Custom MCP Sprints: https://gabrielnino.com/sprints/
 
 ## Included MCP Servers & Tool Schemas
 

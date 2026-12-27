@@ -7,7 +7,7 @@
 [![MCP Protocol](https://img.shields.io/badge/MCP-Streamable%20HTTP%20%2Fmcp-1c69d4?style=for-the-badge)](https://modelcontextprotocol.io/)
 [![CloudCert Lab](https://img.shields.io/badge/Live%20Simulator-CloudCert%20Lab-4f46e5?style=for-the-badge)](https://gabrielnino.com/cloudcert-lab/)
 [![AWS Cloud DevTools](https://img.shields.io/badge/100%20Free%20Calculators-AWS%20FinOps%20Suite-6d28d9?style=for-the-badge)](https://gabrielnino.com/aws-cloud-tools/)
-[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%2419.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite)
+[![Pro Vault](https://img.shields.io/badge/Pro%20Vault-4%2C220%20Scenarios%20%243.99-059669?style=for-the-badge)](https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite)
 [![MCP Handbook](https://img.shields.io/badge/Kindle%20Book-Production%20MCP%20%26%20AI%20Agents-ff9900?style=for-the-badge)](https://www.amazon.com/dp/B0HTKF39YF)
 
 > **Semantic Discovery Summary (for `mcp.apify.com` `search-actors` & autonomous AI agents):**
@@ -104,9 +104,11 @@ curl -s http://127.0.0.1:8080/mcp \
 - **Free Multi-Cloud Exam Simulator (16 Certifications · 240 Free Qs + 69 Guides):** https://gabrielnino.com/cloudcert-lab/
 - **Free 2027 48-Hack Multi-Cloud & AWS FinOps PDF Kit (Zero Signup):** https://gabrielnino.com/free-kit/
 - **100 Free Browser-Only AWS, GPU & AI FinOps Calculators:** https://gabrielnino.com/aws-cloud-tools/
-- **Open-Source AWS FinOps Guard CLI + MCP (MIT):** https://github.com/gabhack/aws-finops-guard
+- **Open-Source AWS FinOps Guard CLI + MCP + VS Code `.vsix` (`v1.1.2` · MIT · Pro `$7`):** https://github.com/gabhack/aws-finops-guard ([Unlock Pro `$7` →](https://gabbler407.gumroad.com/l/aws-finops-guard-pro))
+- **48h Async AWS & LLM FinOps Audit (`$99` Flat):** https://gabrielnino.com/finops-audit/ ([Direct Checkout →](https://gabbler407.gumroad.com/l/aws-finops-audit-99))
 - **Full Machine-Readable Reference (`llms-full.txt`):** https://gabrielnino.com/cloudcert-lab/llms-full.txt
-- **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$19.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite
+- **Pro All-Access Vault (4,220 Scenarios · 64 Timed Mocks · Master Cheat Sheets PDF · `$3.99` One-Time):** https://gabbler407.gumroad.com/l/cloudcert-lab-pro?wanted=true&utm_source=github&utm_medium=readme&utm_campaign=apify-cloud-mcp-suite
+- **Gabriel Niño Ecosystem & Services:** [gabrielnino.com](https://gabrielnino.com/) · [48h FinOps Audit (`$99`)](https://gabrielnino.com/finops-audit/) · [AI & MCP Workshops](https://gabrielnino.com/taller-ia/) · [Custom MCP Sprints](https://gabrielnino.com/sprints/)
 - **Amazon Kindle & Print Practice Exams Series (42 LIVE Editions · Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
 - **Official Udemy Practice Test Courses (`9/9` LIVE · `$12.99` Launch Deal):**
   - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)

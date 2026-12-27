@@ -192,7 +192,7 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
         if bullets < 3:
             issues.append(f"Only {bullets} bullet points detected in description; add >=3 outcome-oriented 'What's Inside' bullets.")
         if price > 0 and anchor <= price:
-            issues.append("Missing value-stack anchor_price_usd > price_usd (e.g., $799 value -> $19.99) to lift perceived savings.")
+            issues.append("Missing value-stack anchor_price_usd > price_usd (e.g., $799 value -> $3.99) to lift perceived savings.")
         if not has_free_sample:
             tips.append("Offer a free sample / PWYW tier or live diagnostic to capture cold traffic emails for follow-up upsells.")
         if not re.search(r"(instant|lifetime|refund|guarantee|no subscription|one-time)", desc.lower()):
