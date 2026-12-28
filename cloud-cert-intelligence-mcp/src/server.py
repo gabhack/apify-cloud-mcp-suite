@@ -257,8 +257,17 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
         cert = resolve_cert(arguments.get("exam", ""))
         if not cert:
             return {"ok": False, "error": "Unknown exam code or slug. Call list_cloud_certifications first."}
-        keyword = (arguments.get("keyword") or "").strip().lower()
-        limit = max(1, min(int(arguments.get("limit", 3)), 5))
+        keyword = str(arguments.get("keyword") or "").strip().lower()
+        raw_limit = arguments.get("limit", 3)
+        if isinstance(raw_limit, bool) or raw_limit is None:
+            return {"ok": False, "error": "limit must be an integer between 1 and 5."}
+        try:
+            limit_val = int(raw_limit)
+        except (TypeError, ValueError):
+            return {"ok": False, "error": "limit must be an integer between 1 and 5."}
+        if limit_val < 1:
+            return {"ok": False, "error": "limit must be >= 1."}
+        limit = min(limit_val, 5)
         free_path = DATA_DIR / "free" / f"{cert['slug']}.json"
         payload = json.loads(free_path.read_text(encoding="utf-8"))
         qs = payload.get("questions", [])
@@ -283,15 +292,23 @@ def handle_tool_call(name: str, arguments: dict[str, Any], request_id: str | Non
         return {"ok": True, "charge": charge, "exam": cert["code"], "count": len(compact), "scenarios": compact}
 
     if name == "calculate_pass_readiness":
+        import math
         cert = resolve_cert(arguments.get("exam", ""), include_extra=True)
         if not cert:
             return {"ok": False, "error": "Unknown exam code or slug. Call list_cloud_certifications first."}
+        raw_score = arguments.get("current_score_pct")
+        raw_days = arguments.get("days_until_exam")
+        raw_hours = arguments.get("study_hours_per_week")
+        if any(isinstance(v, bool) or v is None for v in (raw_score, raw_days, raw_hours)):
+            return {"ok": False, "error": "current_score_pct, days_until_exam, and study_hours_per_week are required numeric fields."}
         try:
-            score = float(arguments["current_score_pct"])
-            days = int(arguments["days_until_exam"])
-            hours = float(arguments["study_hours_per_week"])
+            score = float(raw_score)
+            days = int(raw_days)
+            hours = float(raw_hours)
         except (KeyError, TypeError, ValueError):
             return {"ok": False, "error": "current_score_pct, days_until_exam, and study_hours_per_week are required numeric fields."}
+        if not (math.isfinite(score) and math.isfinite(hours)):
+            return {"ok": False, "error": "Numeric fields must be finite numbers."}
         if not (0 <= score <= 100 and 1 <= days <= 180 and 1 <= hours <= 60):
             return {"ok": False, "error": "Inputs out of valid bounds (score 0-100, days 1-180, hours 1-60)."}
 

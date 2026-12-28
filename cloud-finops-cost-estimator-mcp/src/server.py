@@ -84,14 +84,52 @@ def charge_event(event_name: str, count: int = 1, request_id: str | None = None)
         return {"event": event_name, "count": count, "billed": False, "note": str(exc)[:120]}
 
 
+def _parse_int(args: dict[str, Any], key: str, default: int | None = None) -> tuple[int | None, str | None]:
+    raw = args.get(key, default) if key in args else default
+    if raw is None or isinstance(raw, bool):
+        return None, f"{key} must be an integer."
+    if isinstance(raw, float) and not raw.is_integer():
+        return None, f"{key} must be a whole integer."
+    try:
+        return int(raw), None
+    except (TypeError, ValueError):
+        return None, f"{key} must be a valid integer."
+
+
+def _parse_float(args: dict[str, Any], key: str, default: float | None = None) -> tuple[float | None, str | None]:
+    import math
+    raw = args.get(key, default) if key in args else default
+    if raw is None or isinstance(raw, bool):
+        return None, f"{key} must be a finite number."
+    try:
+        val = float(raw)
+    except (TypeError, ValueError):
+        return None, f"{key} must be a finite number."
+    if not math.isfinite(val):
+        return None, f"{key} must be a finite number."
+    return val, None
+
+
 def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = None) -> dict[str, Any]:
+    if not isinstance(args, dict):
+        return {"ok": False, "error": "Tool arguments must be a JSON object."}
+
     if name == "estimate_serverless_workload":
-        reqs = int(args.get("monthly_requests", 0))
-        if reqs <= 0:
-            return {"ok": False, "error": "monthly_requests must be > 0"}
-        dur_ms = max(1, int(args.get("avg_duration_ms", 200)))
-        mem_mb = max(128, min(10240, int(args.get("memory_mb", 512))))
-        storage_gb = max(0.0, float(args.get("storage_gb", 10)))
+        reqs, err = _parse_int(args, "monthly_requests", 0)
+        if err or reqs is None or reqs <= 0:
+            return {"ok": False, "error": err or "monthly_requests must be > 0"}
+        dur_raw, err = _parse_int(args, "avg_duration_ms", 200)
+        if err or dur_raw is None or dur_raw <= 0:
+            return {"ok": False, "error": err or "avg_duration_ms must be > 0"}
+        mem_raw, err = _parse_int(args, "memory_mb", 512)
+        if err or mem_raw is None or mem_raw <= 0:
+            return {"ok": False, "error": err or "memory_mb must be > 0"}
+        storage_raw, err = _parse_float(args, "storage_gb", 10.0)
+        if err or storage_raw is None or storage_raw < 0:
+            return {"ok": False, "error": err or "storage_gb must be >= 0"}
+        dur_ms = max(1, dur_raw)
+        mem_mb = max(128, min(10240, mem_raw))
+        storage_gb = max(0.0, storage_raw)
 
         gb_sec = reqs * (dur_ms / 1000.0) * (mem_mb / 1024.0)
         lambda_req_cost = max(0, reqs - 1_000_000) * 0.0000002
@@ -131,11 +169,15 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
         }
 
     if name == "estimate_llm_monthly_cost":
-        calls = int(args.get("monthly_calls", 0))
-        in_tok = int(args.get("avg_input_tokens", 0))
-        out_tok = int(args.get("avg_output_tokens", 0))
-        if calls <= 0 or in_tok <= 0 or out_tok <= 0:
-            return {"ok": False, "error": "monthly_calls, avg_input_tokens, and avg_output_tokens must be > 0"}
+        calls, err = _parse_int(args, "monthly_calls", 0)
+        if err or calls is None or calls <= 0:
+            return {"ok": False, "error": err or "monthly_calls must be > 0"}
+        in_tok, err = _parse_int(args, "avg_input_tokens", 0)
+        if err or in_tok is None or in_tok <= 0:
+            return {"ok": False, "error": err or "avg_input_tokens must be > 0"}
+        out_tok, err = _parse_int(args, "avg_output_tokens", 0)
+        if err or out_tok is None or out_tok <= 0:
+            return {"ok": False, "error": err or "avg_output_tokens must be > 0"}
         in_m = (calls * in_tok) / 1_000_000.0
         out_m = (calls * out_tok) / 1_000_000.0
         model_filter = (args.get("model") or "").strip().lower()

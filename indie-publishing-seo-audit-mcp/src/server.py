@@ -173,15 +173,25 @@ def handle_tool_call(name: str, args: dict[str, Any], request_id: str | None = N
         }
 
     if name == "audit_gumroad_cro_listing":
-        title = (args.get("title") or "").strip()
-        desc = (args.get("description") or "").strip()
-        price = args.get("price_usd")
-        anchor = float(args.get("anchor_price_usd") or 0)
+        import math
+        title = str(args.get("title") or "").strip()
+        desc = str(args.get("description") or "").strip()
+        raw_price = args.get("price_usd")
+        raw_anchor = args.get("anchor_price_usd", 0)
         has_free_sample = bool(args.get("has_free_sample", False))
-        if not title or not desc or price is None or float(price) < 0:
-            return {"ok": False, "error": "Provide non-empty title, description, and non-negative price_usd."}
-
-        price = float(price)
+        if not title or not desc or raw_price is None or isinstance(raw_price, bool):
+            return {"ok": False, "error": "Provide non-empty title, description, and non-negative numeric price_usd."}
+        if raw_anchor is None:
+            raw_anchor = 0
+        if isinstance(raw_anchor, bool):
+            return {"ok": False, "error": "anchor_price_usd must be a finite non-negative number."}
+        try:
+            price = float(raw_price)
+            anchor = float(raw_anchor)
+        except (TypeError, ValueError):
+            return {"ok": False, "error": "price_usd and anchor_price_usd must be finite numeric values."}
+        if not (math.isfinite(price) and math.isfinite(anchor)) or price < 0 or anchor < 0:
+            return {"ok": False, "error": "price_usd and anchor_price_usd must be finite non-negative numbers."}
         issues = []
         tips = []
         if len(title) < 18 or len(title) > 90:
