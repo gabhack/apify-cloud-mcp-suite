@@ -63,7 +63,30 @@ Run any server locally with Python 3.10+ (zero external pip dependencies require
 PORT=8080 python3 cloud-cert-intelligence-mcp/src/server.py
 ```
 
-### Connect from Cursor, Claude Desktop, or VS Code (`mcp.json`)
+### Hosted Zero-Key Public Remote MCP Endpoints (Official MCP Registry · Instant Connect)
+
+No local Python setup required — connect directly from **Claude Code, Cursor, Windsurf, VS Code, or ChatGPT** via Streamable HTTP (all 4 live in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=turingagentes)):
+
+```json
+{
+  "mcpServers": {
+    "aws-finops-guard": {
+      "url": "https://turingagentes.com/api/mcp/finops"
+    },
+    "cloudcert-exam-prep": {
+      "url": "https://turingagentes.com/api/mcp/cloudcert"
+    },
+    "whatsapp-n8n-architect": {
+      "url": "https://turingagentes.com/api/mcp/whatsapp-ai"
+    },
+    "indie-publishing-auditor": {
+      "url": "https://turingagentes.com/api/mcp/publishing"
+    }
+  }
+}
+```
+
+### Connect Locally from Cursor, Claude Desktop, or VS Code (`mcp.json`)
 
 ```json
 {
@@ -111,6 +134,6 @@ curl -s http://127.0.0.1:8080/mcp \
 - **Gabriel Niño Ecosystem & Services:** [gabrielnino.com](https://gabrielnino.com/) · [48h FinOps Audit (`$99`)](https://gabrielnino.com/finops-audit/) · [AI & MCP Workshops](https://gabrielnino.com/taller-ia/) · [Custom MCP Sprints](https://gabrielnino.com/sprints/)
 - **Amazon Kindle & Print Practice Exams Series (42 LIVE Editions · Free on Kindle Unlimited):** https://www.amazon.com/author/gabrieln
 - **Official Udemy Practice Test Courses (`9/9` LIVE · `$12.99` Launch Deal):**
-  - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901DEC26&referralCode=D8A856261A80E97E9117) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIDEC26&referralCode=277C95257CA6174C530B) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03DEC26&referralCode=BAE8E864A6D2DF74ADB3)
-  - [AWS AIF-C01](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01DEC26&referralCode=F3F8E6DE85B56E6151A5) · [AWS MLA-C01](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01DEC26&referralCode=BA52EE4BBFC11D3A885E) · [AWS DEA-C01](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01DEC26&referralCode=A1754747AF112676F0B6)
-  - [AWS DVA-C02](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02DEC26&referralCode=5842552C40A062AE0228) · [AWS SAA-C03](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03DEC26&referralCode=7A6DE3C64FBA7EF1F2F0) · [AWS CLF-C02](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02DEC26&referralCode=AE9A07D6FF925933AD30)
+  - [Azure AI-901](https://www.udemy.com/course/microsoft-azure-ai-fundamentals-ai-901-practice-exams-2026-j/?couponCode=AI901JAN27&referralCode=D8A856261A80E97E9117) · [Google Cloud GenAI Leader](https://www.udemy.com/course/google-cloud-generative-ai-leader-practice-exams-2026-2027/?couponCode=GCPGENAIJAN27&referralCode=277C95257CA6174C530B) · [AWS DVA-C03 (New Dec 2026)](https://www.udemy.com/course/aws-certified-developer-associate-dva-c03-practice-exams-p/?couponCode=DVAC03JAN27&referralCode=BAE8E864A6D2DF74ADB3)
+  - [AWS AIF-C01](https://www.udemy.com/course/aws-certified-ai-practitioner-aif-c01-practice-exams-2026-mf/?couponCode=AIFC01JAN27&referralCode=F3F8E6DE85B56E6151A5) · [AWS MLA-C01](https://www.udemy.com/course/aws-machine-learning-engineer-associate-mla-c01-mock-tests/?couponCode=MLAC01JAN27&referralCode=BA52EE4BBFC11D3A885E) · [AWS DEA-C01](https://www.udemy.com/course/aws-certified-data-engineer-associate-dea-c01-mock-exams-d/?couponCode=DEAC01JAN27&referralCode=A1754747AF112676F0B6)
+  - [AWS DVA-C02](https://www.udemy.com/course/aws-certified-developer-associate-dva-c02-practice-exams-dx/?couponCode=DVAC02JAN27&referralCode=5842552C40A062AE0228) · [AWS SAA-C03](https://www.udemy.com/course/aws-solutions-architect-associate-saa-c03-practice-exams-m/?couponCode=SAAC03JAN27&referralCode=7A6DE3C64FBA7EF1F2F0) · [AWS CLF-C02](https://www.udemy.com/course/aws-certified-cloud-practitioner-clf-c02-practice-exams-eg/?couponCode=CLFC02JAN27&referralCode=AE9A07D6FF925933AD30)
